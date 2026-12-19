@@ -41,3 +41,5 @@ The tag triggers a fresh build. If the tests pass, the release job downloads
 the JAR from that run and publishes it under **Releases** using GitHub's
 built-in workflow token. GitHub Releases stores the JAR for download.
 Running the API online requires a hosting destination.
+
+<!-- Trigger CI/CD workflow -->
