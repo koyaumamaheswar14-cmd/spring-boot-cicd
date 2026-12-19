@@ -10,4 +10,8 @@ public class HelloController {
     public Map<String, String> hello() {
         return Map.of("message", "Hello from Spring Boot!");
     }
+    @GetMapping("/hi")
+    public Map<String, String> hi() {
+        return Map.of("message", "Hi from Spring Boot!");
+    }
 }
